@@ -41,7 +41,7 @@ MODELS = {
                              "(head first, then the whole network). Usually more accurate."},
 }
 RESULTS = HERE / "results_tf"
-SAMPLE_DIRS = [HERE / "samples", HERE / "cifake" / "test"]
+SAMPLE_DIRS = [HERE / "sample", HERE / "cifake" / "test"]
 
 st.set_page_config(page_title="Real or AI?", page_icon="🔍", layout="wide",
                    initial_sidebar_state="expanded")
